@@ -5,7 +5,7 @@
 
 **Added before build 82**.
 
-### Description:
+## Description
 Prints basic commands.
 
 **Usage**: "_help_", with no arguments
@@ -17,7 +17,7 @@ Prints basic commands.
 
 **Added before build 82**.
 
-### Description:
+## Description
 Clears the screen.
 
 **Usage**: "_clear_", with no arguments
@@ -29,7 +29,7 @@ Clears the screen.
 
 **Added in build 96.**
 
-### Description:
+## Description
 Prints current build of the Thorium.
 
 **Usage**: "_build_", with no arguments
@@ -41,7 +41,7 @@ Prints current build of the Thorium.
 
 **Added before build 82.**
 
-### Description:
+## Description
 Prints all of the Thorium commands.
 
 **Usage**: "_more_", with no arguments
@@ -53,7 +53,7 @@ _No image_
 
 **Added before build 82.**
 
-### Description:
+## Description
 Exits the Thorium.
 
 **Usage**: ~~omg who needs this~~ "_exit_", with no arguments
