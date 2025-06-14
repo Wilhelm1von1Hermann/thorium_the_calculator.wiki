@@ -73,3 +73,15 @@ Added in build 96.
 Sets up a timer for the n seconds.
 
 **Usage**: "_time n_", where n is the number of seconds.
+
+# 'rand' operation
+
+![image](https://github.com/user-attachments/assets/36b6b4a1-4958-4e5a-bf58-882ec146d7f1)
+
+Added in build 120.
+
+## Description
+
+Returns a random number.
+
+**Usage**: "_rand_", with no arguments.
